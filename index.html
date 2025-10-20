@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nova — Modern Product & Portfolio</title>
+  <meta name="description" content="Nova — modern, responsive product & portfolio template with dark mode, animations and accessible components.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>★</text></svg>">
+</head>
+<body class="light">
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Nova homepage">
+        <svg class="logo" width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2L15 8l6 .5-4.5 3.5L18 20l-6-4-6 4 1.5-7L2 8.5 8 8z"></path></svg>
+        <span>Nova</span>
+      </a>
+
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+        <span class="sr-only">Open navigation</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+      </button>
+
+      <ul id="nav-list" class="nav-list" role="menubar">
+        <li role="none"><a role="menuitem" href="#features">Features</a></li>
+        <li role="none"><a role="menuitem" href="#portfolio">Work</a></li>
+        <li role="none"><a role="menuitem" href="#pricing">Pricing</a></li>
+        <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-pressed="false" title="Toggle dark mode">🌙</button>
+        <a class="cta" href="#contact">Get started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <h1 id="hero-heading">Build beautiful products — faster.</h1>
+        <p class="lead">A modern responsive template with accessible components, subtle motion, and everything you need to show your work and convert visitors.</p>
+        <p class="hero-cta">
+          <a class="btn primary" href="#pricing">Get Started</a>
+          <a class="btn ghost" href="#portfolio">See work</a>
+        </p>
+        <ul class="feature-badges" aria-hidden="true">
+          <li>Responsive</li>
+          <li>Accessible</li>
+          <li>Dark mode</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f7a1a498c2f0f1c2a190ed2b7f9c6a4" alt="Product mockup" loading="lazy">
+      </div>
+    </section>
+
+    <section class="features container" id="features" aria-labelledby="features-heading">
+      <h2 id="features-heading">Why Nova?</h2>
+      <div class="features-grid">
+        <article class="feature" tabindex="0">
+          <div class="icon">⚡</div>
+          <h3>Fast & Lightweight</h3>
+          <p>Optimized CSS and minimal JS for snappy performance and fast load times.</p>
+        </article>
+
+        <article class="feature" tabindex="0">
+          <div class="icon">🧭</div>
+          <h3>Accessible</h3>
+          <p>Semantic markup, keyboard navigation, and good contrast out of the box.</p>
+        </article>
+
+        <article class="feature" tabindex="0">
+          <div class="icon">🎨</div>
+          <h3>Beautiful UI</h3>
+          <p>Hand-tailored styles with a modern design system and flexible components.</p>
+        </article>
+
+        <article class="feature" tabindex="0">
+          <div class="icon">🔐</div>
+          <h3>Privacy-first Forms</h3>
+          <p>Forms validate client-side and never send data anywhere unless you connect an endpoint.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio container" id="portfolio" aria-labelledby="portfolio-heading">
+      <h2 id="portfolio-heading">Selected Work</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?q=80&w=1200&auto=format&fit=crop" alt="Dashboard sample">
+          <div class="card-body">
+            <h3>Analytics Dashboard</h3>
+            <p>A minimal analytics dashboard built for clarity and quick insights.</p>
+            <div class="card-meta">React • Charts • UX</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526378721035-28f6b5b8de5f?q=80&w=1200&auto=format&fit=crop" alt="E-commerce sample">
+          <div class="card-body">
+            <h3>E-commerce UI</h3>
+            <p>Conversion-focused product pages and a frictionless checkout experience.</p>
+            <div class="card-meta">Shopify • Accessibility</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505685296765-3a2736de412f?q=80&w=1200&auto=format&fit=crop" alt="Marketing site sample">
+          <div class="card-body">
+            <h3>Marketing Site</h3>
+            <p>High-performing landing pages with A/B test-ready sections.</p>
+            <div class="card-meta">SEO • Performance</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="pricing container" id="pricing" aria-labelledby="pricing-heading">
+      <h2 id="pricing-heading">Pricing</h2>
+      <div class="pricing-grid" role="list">
+        <article class="plan" role="listitem">
+          <h3>Starter</h3>
+          <div class="price">Free</div>
+          <ul>
+            <li>Single site</li>
+            <li>Community support</li>
+            <li>Basic components</li>
+          </ul>
+          <a class="btn outline" href="#contact">Start free</a>
+        </article>
+
+        <article class="plan featured" role="listitem">
+          <h3>Pro</h3>
+          <div class="price">€29 / mo</div>
+          <ul>
+            <li>Unlimited projects</li>
+            <li>Priority email support</li>
+            <li>Design tokens & templates</li>
+          </ul>
+          <a class="btn primary" href="#contact">Get Pro</a>
+        </article>
+
+        <article class="plan" role="listitem">
+          <h3>Enterprise</h3>
+          <div class="price">Custom</div>
+          <ul>
+            <li>SLAs & onboarding</li>
+            <li>Dedicated support</li>
+            <li>Custom integrations</li>
+          </ul>
+          <a class="btn outline" href="#contact">Contact sales</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="testimonials container" aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading">What people say</h2>
+      <blockquote>
+        “Nova gave our product a clear identity overnight. The dev handoff was perfect.” — <strong>Alex P., Founder</strong>
+      </blockquote>
+    </section>
+
+    <section class="contact container" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p class="muted">Have a project or question? Send a message and we'll reply within 1–2 business days.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required minlength="2" placeholder="Your name">
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+
+        <div class="row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com">
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+
+        <div class="row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Tell us about your project"></textarea>
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send message</button>
+          <button type="button" id="save-draft" class="btn ghost">Save draft</button>
+        </div>
+
+        <div aria-live="polite" id="form-status" class="form-status" hidden></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand small" href="#top"><svg class="logo" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2L15 8l6 .5-4.5 3.5L18 20l-6-4-6 4 1.5-7L2 8.5 8 8z"></path></svg> Nova</a>
+        <p class="muted">© <span id="year"></span> Nova — Built with care.</p>
+      </div>
+      <nav aria-label="Footer" class="footer-nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
